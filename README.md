@@ -29,7 +29,7 @@ ${\color{#60785a}{\textsf{osdd-audhd traits -}}\color{#c0d6bf}{\textsf{ undiagno
 
 <p align="center">
  <details>
-<summary>$\color{#4a7d46}{\textsf{before you interact..}}$</summary><br>
+<summary>$\color{#c8e1bf}{\textsf{before you interact..}}$</summary><br>
 ${\color{#659c60}{\textsf{mostly offline, heavily busy with school}}}$<br>
 ${\color{#79b574}{\textsf{i misspell a lot and may misread some messages}}}$<br>
 ${\color{#8cbf88}{\textsf{kys/sexual/mean jokes, pls tell me b4hand if u dont fw them}}}$<br>
