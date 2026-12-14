@@ -3,12 +3,9 @@ WIPWIPWIPWIP
 </p>
 
 <p align="center">
-<img src="test.png" alt="twotime" align="left" width="1000">
+<img src="test.png" alt="twotime" align="left" width="760">
 </p>
 
-<p align="center">
-<img alt="Hits" src="https://hits.sh/github.com/coffeejeellyyy.svg?style=for-the-badge&label=zombies&color=88b779&labelColor=5e6c5b"/> 
-</p>
 
 <table>
 <tr>
@@ -16,12 +13,15 @@ WIPWIPWIPWIP
 <img src="Untitled12.png" width="500">
 </td>
 <td width="15%" align="right">
-<img src="myduoo.gif" width="280">
+<img src="myduoo.gif" width="200">
 </td>
 </tr>
 </table>
 
-<br clear="both">
+<p align="left">
+<img alt="Hits" src="https://hits.sh/github.com/coffeejeellyyy.svg?style=for-the-badge&label=zombies&color=88b779&labelColor=5e6c5b"/> 
+</p>
+
 
 ${\color{#7f917a}{\textsf{twotime ou render .}}\color{#87b57b}{\textsf{ he/they/xe .}}\color{#628f56}{\textsf{ minor - 14 .}}\color{#57734f}{\textsf{ that one sx5 in mcyt}}}$</br>
 ${\color{#b6d6ae}{\textsf{sx/sp 154 intj melchol .}}\color{#81c76f}{\textsf{ fugo pannacotta fictkin .}}\color{#5c8f4f}{\textsf{ big yumeshipper , semi dni doubles}}}$</br>
