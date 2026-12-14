@@ -13,7 +13,7 @@ WIPWIPWIPWIP
 <br clear="both">
 
 <p align="center">
-<img src="test.png" alt="twotime" align="left" width="800">
+<img src="test.png" alt="twotime" align="left" length="500" width="800">
 </p>
 
 <br clear="both">
