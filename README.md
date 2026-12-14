@@ -11,7 +11,7 @@ WIPWIPWIPWIP
 </p>
 
 <div align="center">
-  <img src="Untitled12.png" alt="twotime" width="700">
+  <img src="Untitled12.png" alt="twotime" width="600">
   <img src="myduoo.gif" alt="twotime" width="180">
 </div>
 
