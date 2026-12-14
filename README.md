@@ -7,7 +7,7 @@ WIPWIPWIPWIP
 </p>
 
 <p align="left">
-<img src="Untitled12.png" alt="twotime" align="left" width="500"> <img src="myduoo.gif" alt="twotime" align="right" width="170"> 
+<img src="Untitled12.png" alt="twotime" align="left" width="500"> <img src="myduoo.gif" alt="twotime" align="right" width="180"> 
 </p>
 
 <br clear="both">
