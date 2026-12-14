@@ -10,11 +10,3 @@
 <p align="center">
 <img src="bottom divider.png" alt="twotime" width="800">
 </p>
-
- <details>
-<summary>$\color{#8f8bd7}{\textsf{︵ dni}}$</summary><br>
-${\color{#ffe3f7}{\textsf{-15, boundary breakers, if you are under 17}} }$<br>
-${\color{#ffcdf0}{\textsf{DO NOT MAKE SEX OR ROMANTIC JOKES W ME!!!}} }$<br>
-${\color{#d1b2ed}{\textsf{if you actively hate on anything i like}} }$<br>
-${\color{#d18fd9}{\textsf{depends on wut it is. but ill likely block u }} }$<br>
- </details>
