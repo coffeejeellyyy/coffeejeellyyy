@@ -10,10 +10,16 @@ WIPWIPWIPWIP
 <img alt="Hits" src="https://hits.sh/github.com/coffeejeellyyy.svg?style=for-the-badge&label=zombies&color=88b779&labelColor=5e6c5b"/> 
 </p>
 
-<div>
-  <img src="Untitled12.png" alt="twotime" align="left" width="500">
-  <img src="myduoo.gif" alt="twotime" align="right" width="180">
-</div>
+<table>
+<tr>
+<td width="85%">
+<img src="Untitled12.png" width="500">
+</td>
+<td width="15%" align="right">
+<img src="myduoo.gif" width="180">
+</td>
+</tr>
+</table>
 
 <br clear="both">
 
