@@ -3,7 +3,7 @@
 </p>
 
 <div align="left">
-<img src="Untitled12.png" alt="twotime" align="left" width="700"> <img src="myduo.gif" alt="twotime" align="right" width="290"> 
+<img src="Untitled12.png" alt="twotime" align="left" width="700"> <img src="myduoo.gif" alt="twotime" align="right" width="290"> 
 </div> 
 
 <br>
