@@ -16,7 +16,7 @@ WIPWIPWIPWIP
 <img src="Untitled12.png" width="500">
 </td>
 <td width="15%" align="right">
-<img src="myduoo.gif" width="180">
+<img src="myduoo.gif" width="280">
 </td>
 </tr>
 </table>
