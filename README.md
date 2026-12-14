@@ -19,7 +19,7 @@ WIPWIPWIPWIP
 </table>
 
 <p align="left">
-<img alt="Hits" src="https://hits.sh/github.com/coffeejeellyyy.svg?style=for-the-badge&label=zombies&color=88b779&labelColor=5e6c5b"/> 
+<a href="https://hits.sh/github.com/coffeejeellyyy/"><img alt="Hits" src="https://hits.sh/github.com/coffeejeellyyy.svg?label=zombies&color=c8e1bf&labelColor=e4e6d4"/></a>
 </p>
 
 
