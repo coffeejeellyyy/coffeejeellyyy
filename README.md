@@ -3,17 +3,15 @@ WIPWIPWIPWIP
 </p>
 
 <p align="center">
+<img src="test.png" alt="twotime" align="left" width="1000">
+</p>
+
+<p align="center">
 <img alt="Hits" src="https://hits.sh/github.com/coffeejeellyyy.svg?style=for-the-badge&label=zombies&color=88b779&labelColor=5e6c5b"/> 
 </p>
 
 <p align="left">
 <img src="Untitled12.png" alt="twotime" align="left" width="500"> <img src="myduoo.gif" alt="twotime" align="right" width="180"> 
-</p>
-
-<br clear="both">
-
-<p align="center">
-<img src="test.png" alt="twotime" align="left" length="500" width="800">
 </p>
 
 <br clear="both">
