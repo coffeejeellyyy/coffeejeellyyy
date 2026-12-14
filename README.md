@@ -12,6 +12,12 @@ WIPWIPWIPWIP
 
 <br clear="both">
 
+<p align="center">
+<img src="test.png" alt="twotime" align="left" width="800">
+</p>
+
+<br clear="both">
+
 ${\color{#7f917a}{\textsf{twotime ou render .}}\color{#87b57b}{\textsf{ he/they/xe .}}\color{#628f56}{\textsf{ minor - 14 .}}\color{#57734f}{\textsf{ that one sx5 in mcyt}}}$</br>
 ${\color{#b6d6ae}{\textsf{sx/sp 154 intj melchol .}}\color{#81c76f}{\textsf{ fugo pannacotta fictkin .}}\color{#5c8f4f}{\textsf{ big yumeshipper , semi dni doubles}}}$</br>
 ${\color{#60785a}{\textsf{osdd-audhd traits -}}\color{#c0d6bf}{\textsf{ undiagnosed .}}\color{#9db897}{\textsf{ w2i, usually offtab, mostly online if w friends}}}$</br>
