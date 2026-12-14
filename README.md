@@ -2,7 +2,7 @@
 WIPWIPWIPWIP
 </p>
 
-<p align="center">
+<p align="left">
 <img alt="Hits" src="https://hits.sh/github.com/coffeejeellyyy.svg?style=for-the-badge&label=zombies&color=88b779&labelColor=5e6c5b"/> 
 </p>
 
@@ -11,7 +11,6 @@ WIPWIPWIPWIP
 </p>
 
 <br clear="both">
-<br>
 
 ${\color{#7f917a}{\textsf{twotime ou render .}}\color{#87b57b}{\textsf{ he/they/xe .}}\color{#628f56}{\textsf{ minor - 14 .}}\color{#57734f}{\textsf{ that one sx5 in mcyt}}}$</br>
 ${\color{#b6d6ae}{\textsf{sx/sp 154 intj melchol .}}\color{#81c76f}{\textsf{ fugo pannacotta fictkin .}}\color{#5c8f4f}{\textsf{ big yumeshipper , semi dni doubles}}}$</br>
