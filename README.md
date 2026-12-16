@@ -2,10 +2,8 @@
 WIPWIPWIPWIP
 </p>
 
-<p align="center"><img src="test.png" alt="twotime" align="left" width="760"></p>
-
-<table><tr><td width="85%"><img src="Untitled12.png" width="500"></td>
-<td width="15%" align="right"><img src="myduoo.gif" width="200"></td></tr></table>
+<p align="left"><img src="test.png" alt="twotime" width="760"><img src="Untitled12.png" width="500"></p>
+<img src="text.gif" width="500">
 
 <p align="left">
 <a href="https://hits.sh/github.com/coffeejeellyyy/"><img alt="Hits" src="https://hits.sh/github.com/coffeejeellyyy.svg?label=zombies&color=c8e1bf&labelColor=e4e6d4"/></a>
