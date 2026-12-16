@@ -1,13 +1,5 @@
-<p align="center">
-WIPWIPWIPWIP
-</p>
-
 <p align="left"><img src="test.png" alt="twotime" width="600"><br><img src="Untitled12.png" width="600"></p>
 <img src="uhmmm.gif" width="580">
-
-<p align="left">
-<a href="https://hits.sh/github.com/coffeejeellyyy/"><img alt="Hits" src="https://hits.sh/github.com/coffeejeellyyy.svg?label=zombies&color=c8e1bf&labelColor=e4e6d4"/></a>
-</p>
 
 ${\color{#b4d2a6}{\textsf{twotime ou render .}}\color{#87b57b}{\textsf{ he/they/xe .}}\color{#e4e6d4}{\textsf{ minor - 14 .}}\color{#57734f}{\textsf{ that one sx5 in mcyt.}}\color{#e4e6d4}{\textsf{ art by me ok?}}}$<br>
 ${\color{#9db897}{\textsf{sx/sp 154 intj melchol .}}\color{#81c76f}{\textsf{ fugo pannacotta fictkin .}}\color{#5c8f4f}{\textsf{ big yumeshipper ,}}\color{#b4d2a6}{\textsf{ semi dni doubles}}}$<br>
@@ -22,7 +14,7 @@ ${\color{#e4e6d4}{\textsf{i misspell a lot and may misread some messages}}}$<br>
 ${\color{#5c8f4f}{\textsf{kys/sexual/mean jokes, pls tell me b4hand if u dont fw them}}}$<br>
 ${\color{#60785a}{\textsf{really bad memory - slight amnesia}}}$<br>
 ${\color{#b4d2a6}{\textsf{newgen to levels.. am a bit late.. im not quite into uu}}}$<br>
- </details>
+</details>
 </p>
 
 <details>
@@ -30,15 +22,27 @@ ${\color{#b4d2a6}{\textsf{newgen to levels.. am a bit late.. im not quite into u
 ${\color{#57734f}{\textsf{T.R.A.S.H (basic dni)}}}$<br>
 ${\color{#e4e6d4}{\textsf{-14, tcoaal, hh and hb, forsaken supports}}}$<br>
 ${\color{#5c8f4f}{\textsf{conversations revolving around religion}}}$<br>
- </details>
+</details>
 </p>
 
 <details>
 <summary>$\color{#628f56}{\textsf{fandoms}}$</summary><br>
-${\color{#57734f}{\textsf{mcyt - hermitcraft, levelssmp, dsmp(oldfan), purgesmp)}}}$<br>
-${\color{#e4e6d4}{\textsf{fps/tps - cs2, bodycam, valorant, deadlock, overwatch, phighting}}}$<br>
-${\color{#5c8f4f}{\textsf{shows-esque - ii, bfdi, tnm, lots, greys anatomy, moral orel, alnst, camp camp}}}$<br>
+${\color{#57734f}{\textsf{mcyt - hermitcraft, levelssmp, purgesmp}}}$<br>
+${\color{#e4e6d4}{\textsf{fps/tps - cs2, valorant, deadlock, phighting}}}$<br>
+${\color{#5c8f4f}{\textsf{shows-esque - ii, bfdi, lots, alnst, camp camp}}}$<br>
 ${\color{#60785a}{\textsf{horror - resident evil, mimic, idv}}}$<br>
 ${\color{#b4d2a6}{\textsf{uhhhhh check strawpage ok..}}}$<br>
  </details>
+</p>
+
+<details>
+<summary>$\color{#628f56}{\textsf{pt info}}$</summary><br>
+${\color{#57734f}{\textsf{c+h very ok! cuddlecomf}}}$<br>
+${\color{#e4e6d4}{\textsf{kisses r ok!! i js wont give back unless close}}}$<br>
+${\color{#5c8f4f}{\textsf{dont cover me pls.. if its a joke then its ok}}}$<br>
+</details>
+</p>
+
+<p align="left">
+<a href="https://hits.sh/github.com/coffeejeellyyy/"><img alt="Hits" src="https://hits.sh/github.com/coffeejeellyyy.svg?label=zombies&color=c8e1bf&labelColor=e4e6d4"/></a>
 </p>
