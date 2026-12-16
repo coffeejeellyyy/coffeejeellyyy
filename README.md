@@ -3,7 +3,7 @@ WIPWIPWIPWIP
 </p>
 
 <p align="left"><img src="test.png" alt="twotime" width="600"><br><img src="Untitled12.png" width="600"></p>
-<img src="uhmmm.gif" width="500">
+<img src="uhmmm.gif" width="580">
 
 <p align="left">
 <a href="https://hits.sh/github.com/coffeejeellyyy/"><img alt="Hits" src="https://hits.sh/github.com/coffeejeellyyy.svg?label=zombies&color=c8e1bf&labelColor=e4e6d4"/></a>
