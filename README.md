@@ -13,7 +13,7 @@ ${\color{#b4d2a6}{\textsf{twotime ou render .}}\color{#87b57b}{\textsf{ he/they/
 ${\color{#9db897}{\textsf{sx/sp 154 intj melchol .}}\color{#81c76f}{\textsf{ fugo pannacotta fictkin .}}\color{#5c8f4f}{\textsf{ big yumeshipper ,}}\color{#b4d2a6}{\textsf{ semi dni doubles}}}$<br>
 ${\color{#60785a}{\textsf{osdd-audhd traits -}}\color{#c0d6bf}{\textsf{ undiagnosed .}}\color{#9db897}{\textsf{ w2i, usually offtab, mostly online if w friends}}}$<br>
 
-<img src="render.png" alt="twotime" align="left" width="300">
+<img src="render.png" alt="twotime" align="left" width="250">
 
 <details>
 <summary>$\color{#628f56}{\textsf{before you interact..}}$</summary><br>
@@ -37,7 +37,8 @@ ${\color{#5c8f4f}{\textsf{conversations revolving around religion}}}$<br>
 <summary>$\color{#628f56}{\textsf{fandoms}}$</summary><br>
 ${\color{#57734f}{\textsf{mcyt - hermitcraft, levelssmp, dsmp(oldfan), purgesmp)}}}$<br>
 ${\color{#e4e6d4}{\textsf{fps/tps - cs2, bodycam, valorant, deadlock, overwatch, phighting}}}$<br>
-${\color{#5c8f4f}{\textsf{shows-esque - ii, bfdi, tnm, lots, greys anatomy, moral orel, alnst}}}$<br>
- ${\color{#60785a}{\textsf{horror - resident evil, mimic, idv}}}$<br>
+${\color{#5c8f4f}{\textsf{shows-esque - ii, bfdi, tnm, lots, greys anatomy, moral orel, alnst, camp camp}}}$<br>
+${\color{#60785a}{\textsf{horror - resident evil, mimic, idv}}}$<br>
+${\color{#b4d2a6}{\textsf{uhhhhh check strawpage ok..}}}$<br>
  </details>
 </p>
