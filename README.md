@@ -38,7 +38,8 @@ ${\color{#5c8f4f}{\textsf{conversations revolving around religion}}}$<br>
 <details>
 <summary>$\color{#628f56}{\textsf{fandoms}}$</summary><br>
 ${\color{#57734f}{\textsf{mcyt - hermitcraft, levelssmp, dsmp(oldfan), purgesmp)}}}$<br>
-${\color{#e4e6d4}{\textsf{fps/tps - cs2, bodycam, valorant, deadlock, overwatch, resident evil}}}$<br>
+${\color{#e4e6d4}{\textsf{fps/tps - cs2, bodycam, valorant, deadlock, overwatch, phighting}}}$<br>
 ${\color{#5c8f4f}{\textsf{shows-esque - ii, bfdi, tnm, lots, greys anatomy, moral orel, alnst}}}$<br>
+ ${\color{#60785a}{\textsf{horror - resident evil, mimic, idv}}}$<br>
  </details>
 </p>
