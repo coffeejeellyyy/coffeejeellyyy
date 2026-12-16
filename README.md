@@ -2,7 +2,7 @@
 WIPWIPWIPWIP
 </p>
 
-<p align="left"><img src="test.png" alt="twotime" width="760"><img src="Untitled12.png" width="760"></p>
+<p align="left"><img src="test.png" alt="twotime" width="600"><br><img src="Untitled12.png" width="600"></p>
 <img src="text.gif" width="500">
 
 <p align="left">
