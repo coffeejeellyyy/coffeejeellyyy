@@ -8,7 +8,7 @@ ${\color{#60785a}{\textsf{osdd-audhd traits -}}\color{#c0d6bf}{\textsf{ undiagno
 <img src="render.png" alt="twotime" align="left" width="250">
 
 <details>
-<summary>$\color{#628f56}{\textsf{before you interact..}}$</summary><br>
+<summary>$\color{#afcfa0}{\textsf{before you interact..}}$</summary><br>
 ${\color{#57734f}{\textsf{mostly offline, heavily busy with school}}}$<br>
 ${\color{#e4e6d4}{\textsf{i misspell a lot and may misread some messages}}}$<br>
 ${\color{#5c8f4f}{\textsf{kys/sexual/mean jokes, pls tell me b4hand if u dont fw them}}}$<br>
@@ -18,7 +18,7 @@ ${\color{#b4d2a6}{\textsf{newgen to levels.. am a bit late.. im not quite into u
 </p>
 
 <details>
-<summary>$\color{#628f56}{\textsf{do not interact..}}$</summary><br>
+<summary>$\color{#bed4ae}{\textsf{do not interact..}}$</summary><br>
 ${\color{#57734f}{\textsf{T.R.A.S.H (basic dni)}}}$<br>
 ${\color{#e4e6d4}{\textsf{-14, tcoaal, hh and hb, forsaken supports}}}$<br>
 ${\color{#5c8f4f}{\textsf{conversations revolving around religion}}}$<br>
@@ -26,7 +26,7 @@ ${\color{#5c8f4f}{\textsf{conversations revolving around religion}}}$<br>
 </p>
 
 <details>
-<summary>$\color{#628f56}{\textsf{fandoms}}$</summary><br>
+<summary>$\color{#ccd9bb}{\textsf{fandoms}}$</summary><br>
 ${\color{#57734f}{\textsf{mcyt - hermitcraft, levelssmp, purgesmp}}}$<br>
 ${\color{#e4e6d4}{\textsf{fps/tps - cs2, valorant, deadlock, phighting}}}$<br>
 ${\color{#5c8f4f}{\textsf{shows-esque - ii, bfdi, lots, alnst, camp camp}}}$<br>
@@ -36,7 +36,7 @@ ${\color{#b4d2a6}{\textsf{uhhhhh check strawpage ok..}}}$<br>
 </p>
 
 <details>
-<summary>$\color{#628f56}{\textsf{pt info}}$</summary><br>
+<summary>$\color{#e6e2d4}{\textsf{pt info}}$</summary><br>
 ${\color{#57734f}{\textsf{c+h very ok! cuddlecomf}}}$<br>
 ${\color{#e4e6d4}{\textsf{kisses r ok!! i js wont give back unless close}}}$<br>
 ${\color{#5c8f4f}{\textsf{dont cover me pls.. if its a joke then its ok}}}$<br>
