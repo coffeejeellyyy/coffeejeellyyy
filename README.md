@@ -40,6 +40,15 @@ ${\color{#e4e6d4}{\textsf{kisses r ok!! i js wont give back unless close}}}$<br>
 ${\color{#5c8f4f}{\textsf{dont cover me pls.. if its a joke then its ok}}}$<br>
 </details>
 
+<details>
+<summary>$\color{#90b77b}{\textsf{friendos..}}$</summary><br>
+$\color{#57734f}{\textsf{tosotd:}}$ [kasi](https://github.com/bieyoo), muzal, ray, iden
+$\color{#e4e6d4}{\textsf{close friends:}}$ [emby](https://github.com/Iiquidsmooth), [awze](https://github.com/Chemicalshot), rex, niko, ayden, harper
+$\color{#5c8f4f}{\textsf{SHOUTOUT TO MY OOMFS im SO SORRY im not quite sure who are my actual oomfs due to me}}$<br>
+$\color{#5c8f4f}{\textsf{being on hiatus for like hwat 3 months.. im so srry... THIS WILL BE UPDATED!!}}$<br>
+$\color{#5c8f4f}{\textsf{JUSTICE WILL BE SERVED BOI I PROMIZ}}$
+</details>
+
 <p align="left">
 <a href="https://hits.sh/github.com/coffeejeellyyy/"><img alt="Hits" src="https://hits.sh/github.com/coffeejeellyyy.svg?label=zombies&color=c8e1bf&labelColor=e4e6d4"/></a>
 </p>
