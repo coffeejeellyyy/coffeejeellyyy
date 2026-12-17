@@ -3,7 +3,7 @@
 
 ${\color{#b4d2a6}{\textsf{twotime ou render .}}\color{#87b57b}{\textsf{ he/they/xe .}}\color{#e4e6d4}{\textsf{ minor - 14 .}}\color{#57734f}{\textsf{ that one sx5 in mcyt.}}\color{#e4e6d4}{\textsf{ art by me ok?}}}$<br>
 ${\color{#9db897}{\textsf{sx/sp 154 intj melchol .}}\color{#81c76f}{\textsf{ fugo pannacotta fictkin .}}\color{#5c8f4f}{\textsf{ big yumeshipper ,}}\color{#b4d2a6}{\textsf{ semi dni doubles}}}$<br>
-${\color{#60785a}{\textsf{osdd-audhd traits -}}\color{#c0d6bf}{\textsf{ undiagnosed .}}\color{#9db897}{\textsf{ w2i, usually offtab, mostly online if w friends}}}$<br>
+${\color{#60785a}{\textsf{osdd-audhd traits -}}\color{#c0d6bf}{\textsf{ undiagnosed .}}\color{#9db897}{\textsf{ w2i, usually offtab, mostly online if w friends}}}$<br><br>
 
 <img src="render.png" alt="twotime" align="left" width="250">
 
@@ -13,7 +13,7 @@ ${\color{#57734f}{\textsf{mostly offline, heavily busy with school}}}$<br>
 ${\color{#e4e6d4}{\textsf{i misspell a lot and may misread some messages}}}$<br>
 ${\color{#5c8f4f}{\textsf{kys/sexual/mean jokes, pls tell me b4hand if u dont fw them}}}$<br>
 ${\color{#60785a}{\textsf{really bad memory - slight amnesia}}}$<br>
-${\color{#b4d2a6}{\textsf{newgen to levels.. am a bit late.. im not quite into uu}}}$<br><br>
+${\color{#b4d2a6}{\textsf{newgen to levels.. am a bit late.. im not quite into uu}}}$<br>
 </details>
 
 
