@@ -13,7 +13,7 @@ ${\color{#57734f}{\textsf{mostly offline, heavily busy with school}}}$<br>
 ${\color{#e4e6d4}{\textsf{i misspell a lot and may misread some messages}}}$<br>
 ${\color{#5c8f4f}{\textsf{kys/sexual/mean jokes, pls tell me b4hand if u dont fw them}}}$<br>
 ${\color{#60785a}{\textsf{really bad memory - slight amnesia}}}$<br>
-${\color{#b4d2a6}{\textsf{newgen to levels.. am a bit late.. im not quite into uu}}}$<br>
+${\color{#b4d2a6}{\textsf{newgen to levels.. am a bit late.. im not quite into uu}}}$<br><br>
 </details>
 
 
