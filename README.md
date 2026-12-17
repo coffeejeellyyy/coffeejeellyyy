@@ -25,7 +25,7 @@ ${\color{#5c8f4f}{\textsf{conversations revolving around religion}}}$<br>
 </details>
 
 <details>
-<summary>$\color{#bed4ae}{\textsf{fandoms}}$</summary><br>
+<summary>$\color{#bed4ae}{\textsf{fandoms..}}$</summary><br>
 ${\color{#57734f}{\textsf{mcyt - hermitcraft, levelssmp, purgesmp}}}$<br>
 ${\color{#e4e6d4}{\textsf{fps/tps - cs2, valorant, deadlock, phighting}}}$<br>
 ${\color{#5c8f4f}{\textsf{shows-esque - ii, bfdi, lots, alnst, camp camp}}}$<br>
@@ -34,10 +34,17 @@ ${\color{#b4d2a6}{\textsf{uhhhhh check strawpage ok..}}}$<br>
  </details>
 
 <details>
-<summary>$\color{#afcfa0}{\textsf{pt info}}$</summary><br>
+<summary>$\color{#afcfa0}{\textsf{pt info..}}$</summary><br>
 ${\color{#57734f}{\textsf{c+h very ok! cuddlecomf}}}$<br>
 ${\color{#e4e6d4}{\textsf{kisses r ok!! i js wont give back unless close}}}$<br>
 ${\color{#5c8f4f}{\textsf{dont cover me pls.. if its a joke then its ok}}}$<br>
+</details>
+
+<details>
+<summary>$\color{#90b77b}{\textsf{friendos..}}$</summary><br>
+${\color{#57734f}{\textsf{tosotd: [kasi](https://github.com/bieyoo), muzal, ray, iden}}}$<br>
+${\color{#e4e6d4}{\textsf{close friends: [emby](https://github.com/Iiquidsmooth), [awze](https://github.com/Chemicalshot), rex, niko, ayden, harper}}}$<br>
+${\color{#5c8f4f}{\textsf{SHOUTOUT TO MY OOMFS im SO SORRY im not quite sure who are my actual oomfs due to me being on hiatus for like hwat 3 months.. im so srry...}}}$<br>
 </details>
 
 <p align="left">
