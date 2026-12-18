@@ -50,9 +50,9 @@ $\color{#57734f}{\textsf{tosotd:}}$
 [kasi](https://github.com/bieyoo), muzal, ray, iden<br>
 $\color{#e4e6d4}{\textsf{close friends:}}$
 [emby](https://github.com/Iiquidsmooth), [awze](https://github.com/Chemicalshot), [rex](https://github.com/rexophobia), niko, ayden, harper, [dri](https://github.com/luminaryduo)<br>
-$\color{#5c8f4f}{\textsf{SHOUTOUT TO MY OOMFS im SO SORRY im not quite sure who my oomfs are and if we still are even}}$
-$\color{#5c8f4f}{\textsf{oomfs due being on hiatus for like hwat 3 months. so am so sirry.. THIS WILL BE UPDATED!!}}$<br>
-$\color{#5c8f4f}{\textsf{JUSTICE WILL BE SERVED BOI I PROMIZ}}$
+$\color{#5c8f4f}{\textsf{oomfs:}}$
+$\color{#5c8f4f}{\textsf{[omo](https://github.com/omor0s), [dol9hinn](https://github.com/Pink-lemonadeduo), im not quite sure!! still wip }}$<br>
+$\color{#5c8f4f}{\textsf{PLSPLPS COME UP TO ME TO BE MENTIOMED IF URE NOT HERE!!!!!}}$
 
 </details>
 
