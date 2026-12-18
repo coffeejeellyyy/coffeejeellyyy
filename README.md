@@ -1,3 +1,4 @@
+${\color{#e4e6d4}{\textsf{THE ONLY RENDER PONY YOU'LL EVER SEE!}}}$
 <p align="left"><img src="test.png" alt="twotime" width="600"><br><br><img src="Untitled12.png" width="600"></p>
 <img src="uhmmm.gif" width="580" height="590">
 
